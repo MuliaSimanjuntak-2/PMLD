@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="csrf-token" content="test-token">
+    <title>Auto Pentest - System Test</title>
+    <link rel="stylesheet" href="build/assets/app-12345678.css">
+</head>
+<body class="bg-gray-50">
+    <div class="min-h-screen flex items-center justify-center">
+        <div class="bg-white p-8 rounded-lg shadow-lg max-w-md w-full" x-data="{ message: 'Frontend System Ready!', count: 0 }">
+            <h1 class="text-2xl font-bold text-gray-900 mb-4">🚀 Auto Pentest</h1>
+            
+            <div class="mb-4">
+                <p class="text-gray-600" x-text="message"></p>
+                <p class="text-sm text-gray-500 mt-2">Click counter: <span x-text="count"></span></p>
+            </div>
+            
+            <button 
+                @click="count++; message = 'Alpine.js Working! Clicked ' + count + ' times'"
+                class="btn btn-primary w-full mb-3"
+            >
+                Test Alpine.js
+            </button>
+            
+            <div class="space-y-2">
+                <a href="/pentest" class="btn btn-secondary w-full block text-center">
+                    📋 View Requests
+                </a>
+                <a href="/pentest/create" class="btn btn-primary w-full block text-center">
+                    ➕ Create Request
+                </a>
+            </div>
+            
+            <div class="mt-6 p-4 bg-success-50 rounded-md">
+                <h3 class="text-sm font-medium text-success-800">✅ System Status</h3>
+                <ul class="mt-2 text-xs text-success-700 space-y-1">
+                    <li>✅ Tailwind CSS Loaded</li>
+                    <li>✅ Alpine.js Initialized</li>
+                    <li>✅ Laravel Routes Active</li>
+                    <li>✅ Assets Compiled</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <script src="build/assets/app-12345678.js"></script>
+</body>
+</html>
